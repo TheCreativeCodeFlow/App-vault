@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background: #070b14;
+  color: #e2e8f0;
+}
+
+* {
+  border-color: rgb(30 41 59 / 1);
+}
